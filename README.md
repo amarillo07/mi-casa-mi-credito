@@ -1,6 +1,6 @@
 # Mi casa, mi crédito
 
-Calculadora hipotecaria de México que se instala en Android y iPhone y funciona sin internet. Compara créditos para comprar casa, comprar terreno, terreno + obra o solo construir, guarda cotizaciones y las exporta en PDF.
+Calculadora hipotecaria de México que se instala en Android y iPhone y funciona sin internet. Compara créditos para comprar casa, comprar terreno, terreno + obra o solo construir, calcula planos, permisos y supervisión de un arquitecto, guarda cotizaciones y las exporta en PDF.
 
 ## Instalar
 
@@ -10,6 +10,10 @@ Calculadora hipotecaria de México que se instala en Android y iPhone y funciona
 ## Privacidad
 
 Las cotizaciones se guardan solo en el celular. Este repositorio no recibe ni contiene datos personales.
+
+## Arquitecto y permisos
+
+Los valores iniciales son puntos medios de guías de precios de 2026 y se cambian en la app: planos $600/m², estudios $30,000, DRO $120/m², licencia $150/m² y supervisión 4% de la obra. Están en `INICIO`, dentro de `fuente/engine.js`.
 
 ## Actualizar tasas
 
